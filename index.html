@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pusat Persiapan Karier Gratis - JobConnect</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue: #2563eb;
+  --blue-dark: #174bc0;
+  --navy: #10213d;
+  --muted: #64748b;
+  --pale: #f3f7ff;
+  --line: #e5ebf5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f8faff;
+  color: var(--navy);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin: auto;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font: 800 23px 'Plus Jakarta Sans';
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #52627a;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 21px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: white;
+  box-shadow: 0 8px 20px #2563eb30;
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+}
+
+.btn-outline {
+  background: white;
+  color: var(--navy);
+  border: 1px solid var(--line);
+}
+
+.hero {
+  padding: 85px 0 75px;
+  background:
+    radial-gradient(circle at 85% 15%, #dce9ff 0, transparent 28%),
+    linear-gradient(135deg, #f8faff, #edf4ff);
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #e2ecff;
+  color: var(--blue-dark);
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.hero h1 {
+  font: 800 clamp(36px, 5vw, 56px)/1.15 'Plus Jakarta Sans';
+  letter-spacing: -2px;
+  margin: 22px 0 18px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero-desc {
+  max-width: 570px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.hero-note {
+  margin-top: 19px;
+  color: #718096;
+  font-size: 12px;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book {
+  width: 260px;
+  min-height: 330px;
+  background: linear-gradient(145deg, #173d83, #2563eb);
+  border-radius: 12px 20px 20px 12px;
+  box-shadow: 22px 24px 50px #17345d35;
+  padding: 30px 25px;
+  color: white;
+  position: relative;
+  transform: rotate(-5deg);
+  border-left: 8px solid #102b61;
+}
+
+.book::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: #ffffff25;
+}
+
+.book-small {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #c7dcff;
+}
+
+.book h2 {
+  font: 800 29px/1.25 'Plus Jakarta Sans';
+  margin-top: 55px;
+  letter-spacing: -1px;
+}
+
+.book p {
+  font-size: 11px;
+  color: #dbeafe;
+  margin-top: 12px;
+}
+
+.book-line {
+  width: 50px;
+  height: 4px;
+  background: #93c5fd;
+  margin-top: 25px;
+  border-radius: 5px;
+}
+
+.book-footer {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.floating-card {
+  position: absolute;
+  background: white;
+  padding: 15px 18px;
+  border-radius: 13px;
+  box-shadow: 0 12px 35px #17345d18;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.floating-card.one {
+  top: 35px;
+  right: 0;
+}
+
+.floating-card.two {
+  bottom: 30px;
+  left: 0;
+}
+
+.floating-card span {
+  display: block;
+  color: var(--blue);
+  font-size: 19px;
+}
+
+.section {
+  padding: 78px 0;
+}
+
+.section-heading {
+  max-width: 680px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font: 800 clamp(25px, 3vw, 35px)/1.3 'Plus Jakarta Sans';
+  margin: 10px 0;
+  letter-spacing: -1px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.problem-section {
+  background: white;
+}
+
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.problem-card {
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+}
+
+.problem-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: #edf4ff;
+  color: var(--blue);
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.problem-card h3 {
+  font: 800 16px 'Plus Jakarta Sans';
+  margin-bottom: 8px;
+}
+
+.problem-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.solution {
+  background: linear-gradient(135deg, #102b61, #2563eb);
+  color: white;
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.solution h2 {
+  font: 800 clamp(27px, 3vw, 37px)/1.3 'Plus Jakarta Sans';
+  margin: 12px 0;
+}
+
+.solution p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.solution-list {
+  display: grid;
+  gap: 13px;
+}
+
+.solution-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+  border-radius: 13px;
+  padding: 18px;
+}
+
+.solution-check {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.solution-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.solution-item small {
+  display: block;
+  color: #dbeafe;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.package-section {
+  background: #f8faff;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.package-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 25px;
+  transition: .2s;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px #17345d10;
+}
+
+.package-number {
+  font: 800 28px 'Plus Jakarta Sans';
+  color: #b4ccff;
+}
+
+.package-card h3 {
+  font: 800 17px 'Plus Jakarta Sans';
+  margin: 12px 0 8px;
+}
+
+.package-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.package-tag {
+  display: inline-block;
+  margin-top: 18px;
+  background: #edf4ff;
+  color: var(--blue);
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.benefit-section {
+  background: white;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.benefit {
+  display: flex;
+  gap: 15px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+
+.benefit-mark {
+  color: var(--blue);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.benefit h3 {
+  font: 800 15px 'Plus Jakarta Sans';
+  margin-bottom: 5px;
+}
+
+.benefit p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.preview {
+  background: #f2f6ff;
+}
+
+.preview-box {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.preview-cover {
+  min-height: 245px;
+  background: linear-gradient(145deg, #173d83, #2563eb);
+  color: white;
+  border-radius: 8px 14px 14px 8px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 9px 12px 25px #17345d20;
+}
+
+.preview-cover small {
+  color: #c7dcff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.preview-cover strong {
+  font: 800 23px/1.3 'Plus Jakarta Sans';
+}
+
+.preview-cover span {
+  font-size: 10px;
+}
+
+.preview-content h3 {
+  font: 800 21px 'Plus Jakarta Sans';
+  margin-bottom: 10px;
+}
+
+.preview-content p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.preview-content ul {
+  margin: 13px 0 0;
+  padding-left: 19px;
+  color: #52627a;
+  font-size: 13px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.step {
+  text-align: center;
+  padding: 25px;
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  background: var(--blue);
+  color: white;
+  border-radius: 14px;
+  font: 800 18px 'Plus Jakarta Sans';
+}
+
+.step h3 {
+  font: 800 16px 'Plus Jakarta Sans';
+  margin-bottom: 7px;
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.form-section {
+  background: linear-gradient(135deg, #102b61, #2563eb);
+  padding: 85px 0;
+}
+
+.form-wrapper {
+  max-width: 610px;
+  margin: auto;
+  background: white;
+  border-radius: 19px;
+  padding: 35px;
+  box-shadow: 0 20px 55px #071b3c30;
+}
+
+.form-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-heading .free {
+  display: inline-block;
+  background: #e9f8ef;
+  color: #16834a;
+  border-radius: 30px;
+  padding: 6px 13px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.form-heading h2 {
+  font: 800 27px 'Plus Jakarta Sans';
+  margin: 12px 0 6px;
+}
+
+.form-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce4f0;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+  transition: .2s;
+}
+
+.form-group input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #2563eb15;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.privacy {
+  text-align: center;
+  color: #8793a6;
+  font-size: 10px;
+  margin-top: 14px;
+}
+
+.success-box {
+  display: none;
+  text-align: center;
+}
+
+.success-box h2 {
+  font: 800 25px 'Plus Jakarta Sans';
+  margin: 15px 0 8px;
+}
+
+.success-box p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  border-radius: 50%;
+  background: #e8f8ef;
+  color: #16834a;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.access-card {
+  background: #f3f7ff;
+  border: 1px solid #dce8ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.access-card h3 {
+  font: 800 15px 'Plus Jakarta Sans';
+  margin-bottom: 10px;
+}
+
+.access-card p {
+  margin: 0 0 14px;
+}
+
+.faq-section {
+  background: white;
+}
+
+.faq-list {
+  max-width: 760px;
+  margin: auto;
+  display: grid;
+  gap: 11px;
+}
+
+details {
+  background: #f8faff;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 17px 19px;
+}
+
+summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+details p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.final-cta {
+  background: #edf4ff;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.final-cta h2 {
+  font: 800 clamp(25px, 3vw, 34px) 'Plus Jakarta Sans';
+  margin-bottom: 10px;
+}
+
+.final-cta p {
+  max-width: 560px;
+  margin: 0 auto 22px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer {
+  background: #0d1c35;
+  color: #dbeafe;
+  padding: 35px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer p {
+  color: #a9b8ce;
+  font-size: 12px;
+}
+
+.footer .logo {
+  color: white;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5ebf5;
+  color: #52627a;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.check-row input {
+  margin-top: 5px;
+  accent-color: #2563eb;
+  flex-shrink: 0;
+}
+
+@media(max-width: 850px) {
+  .hero-grid,
+  .solution-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-visual {
+    min-height: 350px;
+  }
+
+  .problem-grid,
+  .package-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+@media(max-width: 600px) {
+  .container {
+    width: min(100% - 30px, 1120px);
+  }
+
+  .nav {
+    min-height: 67px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav > .btn {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .hero-desc {
+    font-size: 14px;
+  }
+
+  .hero-visual {
+    min-height: 330px;
+  }
+
+  .book {
+    width: 225px;
+    min-height: 290px;
+  }
+
+  .book h2 {
+    font-size: 25px;
+    margin-top: 40px;
+  }
+
+  .floating-card.one {
+    right: -3px;
+  }
+
+  .floating-card.two {
+    left: -3px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .problem-grid,
+  .package-grid,
+  .benefit-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-box {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-cover {
+    max-width: 220px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .form-wrapper {
+    padding: 25px 19px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a href="#" class="logo">Job<span>Connect.</span></a>
+
+    <nav class="nav-links">
+      <a href="#manfaat">Manfaat</a>
+      <a href="#isi-paket">Isi Paket</a>
+      <a href="#cara-akses">Cara Mendapatkan</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a href="#daftar" class="btn btn-primary">Dapatkan Gratis</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <span class="label">PUSAT PERSIAPAN KARIER GRATIS</span>
+
+      <h1>Mulai Langkah Kariermu dengan <span>Persiapan yang Tepat.</span></h1>
+
+      <p class="hero-desc">
+        Bingung mempersiapkan dokumen untuk melamar kerja?
+        Dapatkan Pusat Persiapan Karier Gratis dari JobConnect
+        yang menyediakan e-book panduan CV, template CV profesional,
+        contoh CV fresh graduate, dan checklist persiapan melamar kerja.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#daftar" class="btn btn-primary">Dapatkan Paket Gratis</a>
+        <a href="#isi-paket" class="btn btn-outline">Lihat Isi Paket</a>
+      </div>
+
+      <p class="hero-note">
+        Gratis untuk fresh graduate, siswa SMK, mahasiswa,
+        lulusan perguruan tinggi, dan pencari kerja pemula.
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="book">
+        <div class="book-small">FREE CAREER GUIDE</div>
+        <h2>Panduan Membuat CV yang Menarik</h2>
+        <p>Panduan praktis untuk mempersiapkan diri memasuki dunia kerja.</p>
+        <div class="book-line"></div>
+        <div class="book-footer">JobConnect.</div>
+      </div>
+
+      <div class="floating-card one">
+        <span>GRATIS</span>
+        Tanpa biaya
+      </div>
+
+      <div class="floating-card two">
+        <span>3 Materi</span>
+        Paket persiapan karier
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section problem-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">Pernah Mengalami Ini?</span>
+      <h2>Memulai Melamar Kerja Tidak Selalu Mudah</h2>
+      <p>
+        Banyak pencari kerja pemula masih mengalami kesulitan
+        saat mempersiapkan dokumen untuk melamar pekerjaan.
+      </p>
+    </div>
+
+    <div class="problem-grid">
+
+      <div class="problem-card">
+        <div class="problem-icon">01</div>
+        <h3>Bingung Membuat CV</h3>
+        <p>
+          Tidak tahu bagaimana menyusun informasi diri
+          agar terlihat rapi dan profesional.
+        </p>
+      </div>
+
+      <div class="problem-card">
+        <div class="problem-icon">02</div>
+        <h3>Belum Punya Pengalaman</h3>
+        <p>
+          Merasa kesulitan mengisi CV karena belum
+          memiliki pengalaman kerja.
+        </p>
+      </div>
+
+      <div class="problem-card">
+        <div class="problem-icon">03</div>
+        <h3>Takut CV Kurang Menarik</h3>
+        <p>
+          Belum memahami informasi dan tampilan CV
+          yang sesuai untuk melamar pekerjaan.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section solution">
+  <div class="container solution-grid">
+
+    <div>
+      <span class="eyebrow" style="color:#bfdbfe">SOLUSI DARI JOBCONNECT</span>
+
+      <h2>Persiapkan Dirimu Sebelum Menghadapi Dunia Kerja.</h2>
+
+      <p>
+        JobConnect menyediakan Pusat Persiapan Karier Gratis
+        yang berisi materi praktis untuk membantumu menyusun CV
+        dan mempersiapkan dokumen lamaran kerja.
+      </p>
+    </div>
+
+    <div class="solution-list">
+
+      <div class="solution-item">
+        <div class="solution-check">✓</div>
+        <div>
+          <strong>E-book panduan membuat CV</strong>
+          <small>Pelajari cara menyusun CV dari dasar hingga siap digunakan.</small>
+        </div>
+      </div>
+
+      <div class="solution-item">
+        <div class="solution-check">✓</div>
+        <div>
+          <strong>Template dan contoh CV</strong>
+          <small>Gunakan sebagai referensi untuk menyusun CV profesional.</small>
+        </div>
+      </div>
+
+      <div class="solution-item">
+        <div class="solution-check">✓</div>
+        <div>
+          <strong>Checklist persiapan melamar kerja</strong>
+          <small>Periksa kembali dokumen sebelum mengirim lamaran.</small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section package-section" id="isi-paket">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">APA YANG KAMU DAPATKAN?</span>
+      <h2>Satu Paket untuk Memulai Persiapan Kariermu</h2>
+      <p>
+        Dapatkan materi pendukung yang bisa digunakan
+        untuk mempersiapkan dokumen lamaran kerja.
+      </p>
+    </div>
+
+    <div class="package-grid">
+
+      <div class="package-card">
+        <div class="package-number">01</div>
+        <h3>E-book Panduan Membuat CV</h3>
+        <p>
+          Panduan menyusun CV, menulis profil diri,
+          mencantumkan pengalaman, memilih keterampilan,
+          dan membuat desain profesional.
+        </p>
+        <span class="package-tag">MATERI UTAMA</span>
+      </div>
+
+      <div class="package-card">
+        <div class="package-number">02</div>
+        <h3>Template CV Profesional</h3>
+        <p>
+          Template CV yang dapat digunakan dan disesuaikan
+          dengan informasi pendidikan, pengalaman,
+          serta keterampilan yang dimiliki.
+        </p>
+        <span class="package-tag">TEMPLATE GRATIS</span>
+      </div>
+
+      <div class="package-card">
+        <div class="package-number">03</div>
+        <h3>Checklist Persiapan Melamar Kerja</h3>
+        <p>
+          Daftar pemeriksaan sederhana untuk memastikan
+          informasi CV dan dokumen lamaran sudah siap digunakan.
+        </p>
+        <span class="package-tag">PANDUAN PRAKTIS</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section benefit-section" id="manfaat">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">MANFAAT UNTUKMU</span>
+      <h2>Mulai Persiapan dengan Lebih Terarah</h2>
+      <p>
+        Materi ini dirancang untuk membantu kamu memahami
+        langkah awal dalam mempersiapkan dokumen lamaran kerja.
+      </p>
+    </div>
+
+    <div class="benefit-grid">
+
+      <div class="benefit">
+        <div class="benefit-mark">✓</div>
+        <div>
+          <h3>Memahami Struktur CV</h3>
+          <p>Mengetahui bagian penting yang perlu dicantumkan dalam CV.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-mark">✓</div>
+        <div>
+          <h3>Menampilkan Potensi Diri</h3>
+          <p>Mempelajari cara menjelaskan pendidikan, pengalaman, dan keterampilan.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-mark">✓</div>
+        <div>
+          <h3>Membuat CV Lebih Terstruktur</h3>
+          <p>Menyusun informasi agar lebih mudah dibaca dan dipahami.</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-mark">✓</div>
+        <div>
+          <h3>Mempersiapkan Dokumen Lamaran</h3>
+          <p>Memeriksa kembali CV sebelum digunakan untuk melamar pekerjaan.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section preview">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">PREVIEW MATERI</span>
+      <h2>Lihat Materi yang Akan Kamu Pelajari</h2>
+      <p>
+        Panduan disusun secara bertahap agar mudah dipahami,
+        terutama bagi kamu yang baru mulai mencari pekerjaan.
+      </p>
+    </div>
+
+    <div class="preview-box">
+
+      <div class="preview-cover">
+        <small>FREE CAREER GUIDE</small>
+        <strong>Panduan Membuat CV yang Menarik</strong>
+        <span>JobConnect Career Preparation</span>
+      </div>
+
+      <div class="preview-content">
+        <h3>Panduan Praktis Membuat CV</h3>
+        <p>
+          E-book ini membahas hal-hal penting yang perlu diketahui
+          sebelum membuat CV untuk melamar pekerjaan.
+        </p>
+
+        <ul>
+          <li>Mengenal ciri-ciri CV yang baik.</li>
+          <li>Persiapan dan struktur CV.</li>
+          <li>Cara menulis profil diri.</li>
+          <li>Pendidikan, pengalaman, dan keterampilan.</li>
+          <li>Desain profesional dan kesalahan CV.</li>
+          <li>Contoh CV serta checklist sebelum mengirim.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cara-akses">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">CARA MENDAPATKAN</span>
+      <h2>Hanya Tiga Langkah Mudah</h2>
+      <p>
+        Tidak perlu proses yang rumit untuk mendapatkan
+        materi persiapan karier dari JobConnect.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Isi Formulir</h3>
+        <p>Lengkapi informasi dasar pada formulir pendaftaran.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Dapatkan Akses</h3>
+        <p>Setelah mengirim formulir, kamu akan mendapatkan akses materi.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Mulai Persiapan</h3>
+        <p>Unduh materi dan gunakan sebagai panduan mempersiapkan CV.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="daftar">
+  <div class="container">
+
+    <div class="form-wrapper">
+
+      <div id="registration-area">
+
+        <div class="form-heading">
+          <span class="free">100% GRATIS</span>
+          <h2>Dapatkan Pusat Persiapan Karier</h2>
+          <p>
+            Isi formulir berikut untuk mendapatkan akses
+            ke seluruh materi gratis dari JobConnect.
+          </p>
+        </div>
+
+        <form id="registration-form">
+
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name"
+              placeholder="Masukkan nama lengkap" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email"
+              placeholder="contoh@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Nomor WhatsApp</label>
+            <input type="tel" id="phone" name="phone"
+              placeholder="Contoh: 08xxxxxxxxxx" required>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">
+            Dapatkan Paket Gratis
+          </button>
+
+          <p class="privacy">
+            Informasi yang kamu masukkan digunakan untuk keperluan
+            pendaftaran dan pengelolaan akses materi.
+          </p>
+
+        </form>
+      </div>
+
+      <div class="success-box" id="success-area">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Pendaftaran Berhasil!</h2>
+
+        <p id="success-message">
+          Terima kasih telah mendaftar.
+          Materi persiapan karier sudah bisa kamu akses.
+        </p>
+
+        <div class="access-card">
+
+          <h3>Materi Pusat Persiapan Karier</h3>
+
+          <p>
+            Unduh seluruh materi gratis berikut untuk mulai
+            mempersiapkan CV dan dokumen lamaran kerjamu.
+          </p>
+
+          <div style="display:grid;gap:10px">
+
+            <a class="btn btn-primary" style="width:100%"
+              href="materi/Panduan_Membuat_CV_yang_Menarik_untuk_Fresh_Graduate.pdf"
+              download="Panduan_Membuat_CV_yang_Menarik_untuk_Fresh_Graduate.pdf">
+              Unduh E-book Panduan CV
+            </a>
+
+            <a class="btn btn-outline" style="width:100%"
+              href="materi/Template_CV_Profesional_JobConnect.docx"
+              download="Template_CV_Profesional_JobConnect.docx">
+              Unduh Template CV Profesional
+            </a>
+
+            <a class="btn btn-outline" style="width:100%"
+              href="materi/Contoh_CV_Fresh_Graduate_JobConnect.pdf"
+              download="Contoh_CV_Fresh_Graduate_JobConnect.pdf">
+              Unduh Contoh CV Fresh Graduate
+            </a>
+
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-outline"
+          onclick="showChecklist()">
+          Buka Checklist Persiapan CV
+        </button>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="checklist-area" style="display:none;background:white">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">BONUS PERSIAPAN</span>
+      <h2>Checklist Sebelum Mengirim CV</h2>
+      <p>Centang setiap poin setelah kamu memeriksanya.</p>
+    </div>
+
+    <div style="max-width:650px;margin:auto;background:#f8faff;padding:25px;border:1px solid var(--line);border-radius:15px">
+
+      <div id="checklist-items">
+        <label class="check-row"><input type="checkbox"> Nama dan informasi kontak sudah benar.</label>
+        <label class="check-row"><input type="checkbox"> Email yang digunakan terlihat profesional.</label>
+        <label class="check-row"><input type="checkbox"> Profil diri sudah ditulis dengan jelas.</label>
+        <label class="check-row"><input type="checkbox"> Riwayat pendidikan sudah lengkap.</label>
+        <label class="check-row"><input type="checkbox"> Pengalaman dan proyek sudah dicantumkan.</label>
+        <label class="check-row"><input type="checkbox"> Keterampilan sesuai kemampuan.</label>
+        <label class="check-row"><input type="checkbox"> Tidak ada kesalahan penulisan.</label>
+        <label class="check-row"><input type="checkbox"> Tampilan CV rapi dan mudah dibaca.</label>
+        <label class="check-row"><input type="checkbox"> File CV sudah disimpan dalam format PDF.</label>
+      </div>
+
+      <p id="check-progress" style="margin-top:17px;font-size:13px;font-weight:800;color:var(--blue)">
+        0 dari 9 poin sudah diperiksa
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section class="section faq-section" id="faq">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">FAQ</span>
+      <h2>Pertanyaan yang Sering Diajukan</h2>
+      <p>Informasi tambahan mengenai Pusat Persiapan Karier Gratis.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>Apakah paket ini benar-benar gratis?</summary>
+        <p>
+          Ya. Paket ini merupakan penawaran gratis dari JobConnect
+          untuk membantu pencari kerja mempersiapkan dokumen lamaran.
+        </p>
+      </details>
+
+      <details>
+        <summary>Siapa saja yang bisa mendapatkan paket ini?</summary>
+        <p>
+          Fresh graduate, siswa SMK, mahasiswa, lulusan perguruan tinggi,
+          dan masyarakat umum yang sedang mempersiapkan diri mencari pekerjaan.
+        </p>
+      </details>
+
+      <details>
+        <summary>Bagaimana cara mendapatkan materi?</summary>
+        <p>
+          Isi formulir pendaftaran pada halaman ini.
+          Setelah itu, akses unduhan materi akan ditampilkan.
+        </p>
+      </details>
+
+      <details>
+        <summary>Apakah harus memiliki pengalaman kerja?</summary>
+        <p>
+          Tidak. Materi ini juga ditujukan bagi pencari kerja pemula
+          yang belum memiliki banyak pengalaman.
+        </p>
+      </details>
+
+      <details>
+        <summary>Apakah panduan ini menjamin diterima kerja?</summary>
+        <p>
+          Tidak. Panduan ini membantu mempersiapkan CV,
+          tetapi keputusan penerimaan kerja tetap bergantung
+          pada perusahaan dan proses seleksi.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>Persiapkan Dirimu, Temukan Peluangmu.</h2>
+    <p>
+      Mulai langkah awal menuju dunia kerja dengan mempersiapkan
+      dokumen lamaran dan menemukan peluang karier bersama JobConnect.
+    </p>
+    <a href="#daftar" class="btn btn-primary">Dapatkan Paket Gratis</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-content">
+
+    <div>
+      <a href="#" class="logo">Job<span>Connect.</span></a>
+      <p>Connect Your Skills, Discover Your Career.</p>
+    </div>
+
+    <p>© 2026 JobConnect. All rights reserved.</p>
+
+  </div>
+</footer>
+
+<script>
+const form = document.getElementById("registration-form");
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (!form.reportValidity()) {
+    return;
+  }
+
+  const name = document.getElementById("name").value.trim();
+
+  document.getElementById("registration-area").style.display = "none";
+  document.getElementById("success-area").style.display = "block";
+
+  document.getElementById("success-message").textContent =
+    "Terima kasih, " + name +
+    "! Formulir berhasil dikirim pada halaman demo ini. " +
+    "Materi persiapan karier sudah bisa kamu akses.";
+
+  document.getElementById("success-area").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+});
+
+function showChecklist() {
+  const section = document.getElementById("checklist-area");
+
+  section.style.display = "block";
+
+  section.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+const checklistInputs = document.querySelectorAll("#checklist-items input");
+
+checklistInputs.forEach(function(input) {
+  input.addEventListener("change", updateProgress);
+});
+
+function updateProgress() {
+  const total = checklistInputs.length;
+
+  const checked = document.querySelectorAll(
+    "#checklist-items input:checked"
+  ).length;
+
+  document.getElementById("check-progress").textContent =
+    checked + " dari " + total + " poin sudah diperiksa";
+}
+</script>
+
+</body>
+</html>
