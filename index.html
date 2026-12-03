@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -51,6 +52,8 @@ button, input {
   width: min(1120px, calc(100% - 40px));
   margin: auto;
 }
+
+/* NAVBAR */
 
 .topbar {
   position: sticky;
@@ -124,6 +127,8 @@ button, input {
   color: var(--navy);
   border: 1px solid var(--line);
 }
+
+/* HERO */
 
 .hero {
   padding: 85px 0 75px;
@@ -274,6 +279,8 @@ button, input {
   font-size: 19px;
 }
 
+/* SECTION */
+
 .section {
   padding: 78px 0;
 }
@@ -303,6 +310,8 @@ button, input {
   font-size: 14px;
 }
 
+/* PROBLEM */
+
 .problem-section {
   background: white;
 }
@@ -317,7 +326,7 @@ button, input {
   padding: 25px;
   border: 1px solid var(--line);
   border-radius: 15px;
-  background: #fff;
+  background: white;
 }
 
 .problem-icon {
@@ -342,6 +351,8 @@ button, input {
   color: var(--muted);
   font-size: 13px;
 }
+
+/* SOLUTION */
 
 .solution {
   background: linear-gradient(135deg, #102b61, #2563eb);
@@ -387,7 +398,7 @@ button, input {
   place-items: center;
   flex-shrink: 0;
   border-radius: 50%;
-  background: #ffffff;
+  background: white;
   color: var(--blue);
   font-weight: 800;
 }
@@ -404,21 +415,25 @@ button, input {
   margin-top: 3px;
 }
 
+/* PACKAGE */
+
 .package-section {
   background: #f8faff;
 }
 
 .package-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 850px;
+  margin: auto;
 }
 
 .package-card {
   background: white;
   border: 1px solid var(--line);
   border-radius: 16px;
-  padding: 25px;
+  padding: 28px;
   transition: .2s;
 }
 
@@ -433,7 +448,7 @@ button, input {
 }
 
 .package-card h3 {
-  font: 800 17px 'Plus Jakarta Sans';
+  font: 800 18px 'Plus Jakarta Sans';
   margin: 12px 0 8px;
 }
 
@@ -452,6 +467,8 @@ button, input {
   font-size: 10px;
   font-weight: 800;
 }
+
+/* BENEFIT */
 
 .benefit-section {
   background: white;
@@ -486,6 +503,8 @@ button, input {
   font-size: 13px;
   color: var(--muted);
 }
+
+/* PREVIEW */
 
 .preview {
   background: #f2f6ff;
@@ -548,6 +567,8 @@ button, input {
   font-size: 13px;
 }
 
+/* STEPS */
+
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -580,6 +601,8 @@ button, input {
   color: var(--muted);
   font-size: 13px;
 }
+
+/* FORM */
 
 .form-section {
   background: linear-gradient(135deg, #102b61, #2563eb);
@@ -658,6 +681,17 @@ button, input {
   margin-top: 14px;
 }
 
+.demo-notice {
+  background: #fff8e7;
+  border: 1px solid #f3dfad;
+  color: #795b16;
+  border-radius: 9px;
+  padding: 11px 13px;
+  font-size: 11px;
+  margin-top: 15px;
+  text-align: center;
+}
+
 .success-box {
   display: none;
   text-align: center;
@@ -705,6 +739,35 @@ button, input {
   margin: 0 0 14px;
 }
 
+.access-card .btn {
+  width: 100%;
+}
+
+/* CHECKLIST */
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5ebf5;
+  color: #52627a;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.check-row input {
+  margin-top: 5px;
+  accent-color: #2563eb;
+  flex-shrink: 0;
+}
+
+.check-row:has(input:checked) {
+  color: #16834a;
+}
+
+/* FAQ */
+
 .faq-section {
   background: white;
 }
@@ -734,6 +797,8 @@ details p {
   font-size: 13px;
   margin-top: 10px;
 }
+
+/* CTA & FOOTER */
 
 .final-cta {
   background: #edf4ff;
@@ -775,22 +840,7 @@ details p {
   color: white;
 }
 
-.check-row {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  padding: 12px 0;
-  border-bottom: 1px solid #e5ebf5;
-  color: #52627a;
-  font-size: 13px;
-  cursor: pointer;
-}
-
-.check-row input {
-  margin-top: 5px;
-  accent-color: #2563eb;
-  flex-shrink: 0;
-}
+/* RESPONSIVE */
 
 @media(max-width: 850px) {
   .hero-grid,
@@ -807,8 +857,7 @@ details p {
     min-height: 350px;
   }
 
-  .problem-grid,
-  .package-grid {
+  .problem-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -926,8 +975,8 @@ details p {
       <p class="hero-desc">
         Bingung mempersiapkan dokumen untuk melamar kerja?
         Dapatkan Pusat Persiapan Karier Gratis dari JobConnect
-        yang menyediakan e-book panduan CV, template CV profesional,
-        contoh CV fresh graduate, dan checklist persiapan melamar kerja.
+        yang menyediakan e-book panduan membuat CV dan checklist
+        persiapan dokumen lamaran kerja.
       </p>
 
       <div class="hero-actions">
@@ -956,7 +1005,7 @@ details p {
       </div>
 
       <div class="floating-card two">
-        <span>3 Materi</span>
+        <span>2 Materi</span>
         Paket persiapan karier
       </div>
     </div>
@@ -968,7 +1017,7 @@ details p {
   <div class="container">
 
     <div class="section-heading">
-      <span class="eyebrow">Pernah Mengalami Ini?</span>
+      <span class="eyebrow">PERNAH MENGALAMI INI?</span>
       <h2>Memulai Melamar Kerja Tidak Selalu Mudah</h2>
       <p>
         Banyak pencari kerja pemula masih mengalami kesulitan
@@ -1037,16 +1086,8 @@ details p {
       <div class="solution-item">
         <div class="solution-check">✓</div>
         <div>
-          <strong>Template dan contoh CV</strong>
-          <small>Gunakan sebagai referensi untuk menyusun CV profesional.</small>
-        </div>
-      </div>
-
-      <div class="solution-item">
-        <div class="solution-check">✓</div>
-        <div>
-          <strong>Checklist persiapan melamar kerja</strong>
-          <small>Periksa kembali dokumen sebelum mengirim lamaran.</small>
+          <strong>Checklist persiapan CV dan lamaran kerja</strong>
+          <small>Periksa kembali informasi dan dokumen sebelum mengirim lamaran.</small>
         </div>
       </div>
 
@@ -1059,7 +1100,7 @@ details p {
 
     <div class="section-heading">
       <span class="eyebrow">APA YANG KAMU DAPATKAN?</span>
-      <h2>Satu Paket untuk Memulai Persiapan Kariermu</h2>
+      <h2>Dua Materi untuk Memulai Persiapan Kariermu</h2>
       <p>
         Dapatkan materi pendukung yang bisa digunakan
         untuk mempersiapkan dokumen lamaran kerja.
@@ -1073,31 +1114,21 @@ details p {
         <h3>E-book Panduan Membuat CV</h3>
         <p>
           Panduan menyusun CV, menulis profil diri,
-          mencantumkan pengalaman, memilih keterampilan,
-          dan membuat desain profesional.
+          mencantumkan pendidikan, pengalaman, dan keterampilan,
+          serta memahami desain CV yang profesional.
         </p>
-        <span class="package-tag">MATERI UTAMA</span>
+        <span class="package-tag">E-BOOK GRATIS</span>
       </div>
 
       <div class="package-card">
         <div class="package-number">02</div>
-        <h3>Template CV Profesional</h3>
-        <p>
-          Template CV yang dapat digunakan dan disesuaikan
-          dengan informasi pendidikan, pengalaman,
-          serta keterampilan yang dimiliki.
-        </p>
-        <span class="package-tag">TEMPLATE GRATIS</span>
-      </div>
-
-      <div class="package-card">
-        <div class="package-number">03</div>
-        <h3>Checklist Persiapan Melamar Kerja</h3>
+        <h3>Checklist Persiapan CV dan Lamaran Kerja</h3>
         <p>
           Daftar pemeriksaan sederhana untuk memastikan
-          informasi CV dan dokumen lamaran sudah siap digunakan.
+          informasi CV dan dokumen lamaran sudah lengkap
+          sebelum digunakan untuk melamar pekerjaan.
         </p>
-        <span class="package-tag">PANDUAN PRAKTIS</span>
+        <span class="package-tag">CHECKLIST GRATIS</span>
       </div>
 
     </div>
@@ -1187,7 +1218,7 @@ details p {
           <li>Cara menulis profil diri.</li>
           <li>Pendidikan, pengalaman, dan keterampilan.</li>
           <li>Desain profesional dan kesalahan CV.</li>
-          <li>Contoh CV serta checklist sebelum mengirim.</li>
+          <li>Checklist sebelum mengirim CV.</li>
         </ul>
       </div>
 
@@ -1218,13 +1249,13 @@ details p {
       <div class="step">
         <div class="step-number">02</div>
         <h3>Dapatkan Akses</h3>
-        <p>Setelah mengirim formulir, kamu akan mendapatkan akses materi.</p>
+        <p>Setelah mengirim formulir, akses materi akan ditampilkan.</p>
       </div>
 
       <div class="step">
         <div class="step-number">03</div>
         <h3>Mulai Persiapan</h3>
-        <p>Unduh materi dan gunakan sebagai panduan mempersiapkan CV.</p>
+        <p>Unduh e-book dan gunakan checklist untuk mempersiapkan lamaran.</p>
       </div>
 
     </div>
@@ -1243,7 +1274,7 @@ details p {
           <h2>Dapatkan Pusat Persiapan Karier</h2>
           <p>
             Isi formulir berikut untuk mendapatkan akses
-            ke seluruh materi gratis dari JobConnect.
+            ke materi gratis dari JobConnect.
           </p>
         </div>
 
@@ -1272,9 +1303,14 @@ details p {
           </button>
 
           <p class="privacy">
-            Informasi yang kamu masukkan digunakan untuk keperluan
-            pendaftaran dan pengelolaan akses materi.
+            Informasi yang kamu masukkan digunakan untuk
+            keperluan pendaftaran dan pengelolaan akses materi.
           </p>
+
+          <div class="demo-notice">
+            Formulir ini masih berupa simulasi tampilan.
+            Data belum dikirim atau disimpan ke database.
+          </div>
 
         </form>
       </div>
@@ -1295,74 +1331,119 @@ details p {
           <h3>Materi Pusat Persiapan Karier</h3>
 
           <p>
-            Unduh seluruh materi gratis berikut untuk mulai
-            mempersiapkan CV dan dokumen lamaran kerjamu.
+            Unduh e-book gratis dan buka checklist berikut
+            untuk mulai mempersiapkan CV dan dokumen lamaran kerjamu.
           </p>
 
           <div style="display:grid;gap:10px">
 
-            <a class="btn btn-primary" style="width:100%"
-              href="materi/Panduan_Membuat_CV_yang_Menarik_untuk_Fresh_Graduate.pdf"
-              download="Panduan_Membuat_CV_yang_Menarik_untuk_Fresh_Graduate.pdf">
+            <a class="btn btn-primary"
+              href="E-book_Panduan_CV_Fresh_Graduate_Redesign.pdf"
+              download="E-book_Panduan_CV_Fresh_Graduate_Redesign.pdf">
               Unduh E-book Panduan CV
             </a>
 
-            <a class="btn btn-outline" style="width:100%"
-              href="materi/Template_CV_Profesional_JobConnect.docx"
-              download="Template_CV_Profesional_JobConnect.docx">
-              Unduh Template CV Profesional
-            </a>
-
-            <a class="btn btn-outline" style="width:100%"
-              href="materi/Contoh_CV_Fresh_Graduate_JobConnect.pdf"
-              download="Contoh_CV_Fresh_Graduate_JobConnect.pdf">
-              Unduh Contoh CV Fresh Graduate
-            </a>
+            <button type="button" class="btn btn-outline"
+              onclick="showChecklist()">
+              Buka Checklist Persiapan CV dan Lamaran Kerja
+            </button>
 
           </div>
         </div>
 
-        <button type="button" class="btn btn-outline"
+        <a href="#checklist-area" class="btn btn-outline"
           onclick="showChecklist()">
-          Buka Checklist Persiapan CV
-        </button>
+          Lihat Checklist
+        </a>
 
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="checklist-area" style="display:none;background:white">
+<section class="section" id="checklist-area"
+  style="display:none;background:white">
+
   <div class="container">
 
     <div class="section-heading">
       <span class="eyebrow">BONUS PERSIAPAN</span>
-      <h2>Checklist Sebelum Mengirim CV</h2>
+      <h2>Checklist Persiapan CV dan Lamaran Kerja</h2>
       <p>Centang setiap poin setelah kamu memeriksanya.</p>
     </div>
 
     <div style="max-width:650px;margin:auto;background:#f8faff;padding:25px;border:1px solid var(--line);border-radius:15px">
 
       <div id="checklist-items">
-        <label class="check-row"><input type="checkbox"> Nama dan informasi kontak sudah benar.</label>
-        <label class="check-row"><input type="checkbox"> Email yang digunakan terlihat profesional.</label>
-        <label class="check-row"><input type="checkbox"> Profil diri sudah ditulis dengan jelas.</label>
-        <label class="check-row"><input type="checkbox"> Riwayat pendidikan sudah lengkap.</label>
-        <label class="check-row"><input type="checkbox"> Pengalaman dan proyek sudah dicantumkan.</label>
-        <label class="check-row"><input type="checkbox"> Keterampilan sesuai kemampuan.</label>
-        <label class="check-row"><input type="checkbox"> Tidak ada kesalahan penulisan.</label>
-        <label class="check-row"><input type="checkbox"> Tampilan CV rapi dan mudah dibaca.</label>
-        <label class="check-row"><input type="checkbox"> File CV sudah disimpan dalam format PDF.</label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Nama dan informasi kontak sudah benar.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Email yang digunakan terlihat profesional.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Profil diri sudah ditulis dengan jelas.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Riwayat pendidikan sudah lengkap.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Pengalaman dan proyek sudah dicantumkan.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Keterampilan sesuai kemampuan.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Tidak ada kesalahan penulisan.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Tampilan CV rapi dan mudah dibaca.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          File CV sudah disimpan dalam format PDF.
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox">
+          Dokumen pendukung lamaran sudah disiapkan.
+        </label>
+
       </div>
 
-      <p id="check-progress" style="margin-top:17px;font-size:13px;font-weight:800;color:var(--blue)">
-        0 dari 9 poin sudah diperiksa
+      <p id="check-progress"
+        style="margin-top:17px;font-size:13px;font-weight:800;color:var(--blue)">
+        0 dari 10 poin sudah diperiksa
       </p>
+
+      <button type="button" class="btn btn-outline"
+        style="margin-top:15px"
+        onclick="resetChecklist()">
+        Reset Checklist
+      </button>
 
     </div>
   </div>
 </section>
 
+<!-- FAQ -->
 <section class="section faq-section" id="faq">
   <div class="container">
 
@@ -1394,7 +1475,7 @@ details p {
         <summary>Bagaimana cara mendapatkan materi?</summary>
         <p>
           Isi formulir pendaftaran pada halaman ini.
-          Setelah itu, akses unduhan materi akan ditampilkan.
+          Setelah itu, akses materi unduhan akan ditampilkan.
         </p>
       </details>
 
@@ -1419,6 +1500,7 @@ details p {
   </div>
 </section>
 
+<!-- CTA -->
 <section class="final-cta">
   <div class="container">
     <h2>Persiapkan Dirimu, Temukan Peluangmu.</h2>
@@ -1430,6 +1512,7 @@ details p {
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer class="footer">
   <div class="container footer-content">
 
@@ -1460,8 +1543,8 @@ form.addEventListener("submit", function(event) {
 
   document.getElementById("success-message").textContent =
     "Terima kasih, " + name +
-    "! Formulir berhasil dikirim pada halaman demo ini. " +
-    "Materi persiapan karier sudah bisa kamu akses.";
+    "! Pendaftaran pada halaman demo berhasil disimulasikan. " +
+    "Silakan akses materi persiapan karier yang tersedia.";
 
   document.getElementById("success-area").scrollIntoView({
     behavior: "smooth",
@@ -1474,13 +1557,17 @@ function showChecklist() {
 
   section.style.display = "block";
 
-  section.scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-  });
+  setTimeout(function() {
+    section.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }, 100);
 }
 
-const checklistInputs = document.querySelectorAll("#checklist-items input");
+const checklistInputs = document.querySelectorAll(
+  "#checklist-items input[type='checkbox']"
+);
 
 checklistInputs.forEach(function(input) {
   input.addEventListener("change", updateProgress);
@@ -1495,6 +1582,14 @@ function updateProgress() {
 
   document.getElementById("check-progress").textContent =
     checked + " dari " + total + " poin sudah diperiksa";
+}
+
+function resetChecklist() {
+  checklistInputs.forEach(function(input) {
+    input.checked = false;
+  });
+
+  updateProgress();
 }
 </script>
 
